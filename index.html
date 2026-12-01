@@ -1,22 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tabitha Kelley | Graphic and Web Designer</title>
-    <link rel="stylesheet" href="style.css">
-    <meta name="description"
-        content="Portfolio of Tabitha Kelley, a graphic and web designer specializing in web design, accessibility, typography, and visual communication.">
+<!-- ============================================================
+         01. DOCUMENT HEAD & RESOURCES
+         ============================================================ -->
 
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Tabitha Kelley | Graphic and Web Designer</title>
+    <meta
+        content="Portfolio of Tabitha Kelley, a graphic and web designer specializing in web design, accessibility, typography, and visual communication."
+        name="description" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <script defer="" src="script.js"></script>
 </head>
 
 <body id="top">
+
+    <!-- ============================================================
+             02. ACCESSIBILITY: SKIP LINK
+             ============================================================ -->
     <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ============================================================
+             03. HEADER & NAVIGATION
+             ============================================================ -->
     <header class="site-header">
-        <a class="brand" href="index.html"><span class="brand-name">Tabitha Kelley</span><span
-                class="brand-title">Graphic &amp; Web Designer</span></a>
-        <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="index.html"> <span class="brand-name">Tabitha Kelley</span> <span
+                class="brand-title">Graphic &amp; Web Designer</span> </a>
+        <button aria-controls="main-navigation" aria-expanded="false" aria-label="Open navigation menu"
+            class="menu-toggle" type="button">
+            <span class="menu-icon"></span>
+            <span class="menu-icon"></span>
+            <span class="menu-icon"></span>
+        </button>
+        <nav aria-label="Main navigation" class="site-nav" id="main-navigation">
             <a href="#work">Work</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
@@ -24,19 +48,85 @@
             <a href="#contact">Contact</a>
         </nav>
     </header>
-    <main id="main-content">
+    <main id="main-content" tabindex="-1">
+
+        <!-- ============================================================
+                 04. HERO
+                 ============================================================ -->
+
         <section class="hero">
+
+            <!-- Hero Introduction -->
+
             <div class="hero-content">
-                <p class="eyebrow">Responsive Web Design • Graphic Design • Accessibility</p>
-                <h1>Thoughtful design with a dark, refined point of view.</h1>
-                <p class="hero-description">I create visually organized websites and design experiences that balance
-                    creativity, usability, and purpose.</p>
+                <p class="eyebrow">
+                    Design • Development • Accessibility
+                </p>
+                <h1>
+                    <span class="hero-line">Creative design.</span>
+                    <span class="hero-line">Thoughtful development.</span>
+                    <span class="hero-line hero-accent">
+                        Meaningful experiences.
+                    </span>
+                </h1>
+                <p class="hero-description">
+                    I'm a graphic and web designer who brings
+                    visual creativity and thoughtful development
+                    together to create responsive, accessible
+                    websites and meaningful visual experiences.
+                </p>
+
+                <!-- Primary Calls to Action -->
+
                 <div class="hero-buttons">
-                    <a class="button primary-button" href="#work">View My Work</a>
-                    <a class="button secondary-button" href="#contact">Contact Me</a>
+                    <a class="button primary-button" href="#work">
+                        Explore My Work
+                        <span aria-hidden="true">→</span>
+                    </a>
+                    <a class="button secondary-button" href="#resume">
+                        View Résumé
+                    </a>
+                </div>
+
+                <!-- Professional Links -->
+
+                <nav class="professional-links" aria-label="Professional profiles">
+
+                    <a href="https://www.linkedin.com/in/tabitha-kelley/" target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="https://github.com/tabithajean0927" target="_blank" rel="noopener noreferrer">
+                        GitHub
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="#contact">
+                        Contact
+                        <span aria-hidden="true">↓</span>
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <!-- Decorative Brand Element -->
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="hero-orbit orbit-outer"></div>
+                <div class="hero-orbit orbit-inner"></div>
+                <div class="hero-monogram">
+                    TK
                 </div>
             </div>
+
         </section>
+
+
+        <!-- ============================================================
+                 05. FEATURED PROJECTS
+                 ============================================================ -->
         <section class="work-section" id="work">
             <div class="section-heading">
                 <p class="eyebrow">Selected Projects</p>
@@ -45,163 +135,343 @@
                     clear communication.</p>
             </div>
             <div class="project-grid">
+                <!-- Project: Fernscape Interiors -->
                 <article class="project-card">
                     <div class="project-preview">
-                        <img src="assets/images/fernscape-homepage.png"
-                            alt="Fernscape Interiors homepage featuring indoor plants and consultation information" loading="lazy">
+                        <img alt="Fernscape Interiors homepage featuring indoor plants and consultation information"
+                            loading="lazy" src="assets/images/fernscape-homepage.png" />
                     </div>
                     <div class="project-content">
                         <p class="project-type">Responsive Web Design</p>
                         <h3>Fernscape Interiors</h3>
-                        <p>A responsive four-page website designed and developed for an interior plant styling business,
-                            with an emphasis on accessibility, usability, and consistent branding.</p>
+                        <p> A responsive four-page website created for an interior plant styling business. The project
+                            focuses on intuitive navigation, consistent branding, accessibility, and a seamless
+                            experience across desktop and mobile devices. </p>
                         <ul class="project-tools">
                             <li>HTML</li>
                             <li>CSS</li>
                             <li>Bootstrap</li>
                             <li>Accessibility</li>
                         </ul>
-                        <a class="project-link" href="fernscape.html">View Case Study →</a>
+                        <a aria-label="View Fernscape Interiors case study" class="project-link" href="fernscape.html">
+                            View Case Study → </a>
                     </div>
                 </article>
+                <!-- Project: The House Beyond Memory -->
                 <article class="project-card">
                     <div class="project-preview book-preview">
-                        <img src="assets/images/house-beyond-memory-mockup.jpg"
-                            alt="The House Beyond Memory gothic book-jacket mockup" loading="lazy">
+                        <img alt="The House Beyond Memory gothic book-jacket mockup" loading="lazy"
+                            src="assets/images/house-beyond-memory-mockup.jpg" />
                     </div>
                     <div class="project-content">
                         <p class="project-type">Book Jacket Design</p>
                         <h3>The House Beyond Memory</h3>
-                        <p>A gothic book-jacket concept developed through research, typography, illustration, and
-                            print-layout exploration to create a cohesive visual identity across the front cover,
-                            spine, and back cover.</p>
+                        <p> A gothic book-jacket design exploring the relationship between typography, illustration, and
+                            visual storytelling. Developed as a cohesive print design across the front cover, spine, and
+                            back cover. </p>
                         <ul class="project-tools">
                             <li>InDesign</li>
                             <li>Photoshop</li>
                             <li>Typography</li>
                             <li>Print Design </li>
                         </ul>
-                        <a class="project-link" href="house-beyond-memory.html">View Case Study→</a>
-
+                        <a aria-label="View The House Beyond Memory case study" class="project-link"
+                            href="house-beyond-memory.html"> View Case Study → </a>
                     </div>
                 </article>
             </div>
-
         </section>
+
+        <!-- ============================================================
+                 06. ABOUT
+                 ============================================================ -->
         <section class="about-section" id="about">
             <div class="about-image">
-                <img src="assets/images/tabitha-kelley-headshot.png" alt="Tabitha Kelley, graphic and web designer" loading="lazy">
+                <img src="assets/images/tabitha-kelley-headshot.png" alt="Tabitha Kelley, graphic and web designer"
+                    width="800" height="1000" loading="lazy">
             </div>
             <div class="about-content">
                 <p class="eyebrow">About Me</p>
-                <h2>Designing with creativity, clarity, and purpose.</h2>
-                <p>I am a graphic and web designer completing my Bachelor of Arts in Graphic Design and Media Arts at
-                    Southern New Hampshire University. I enjoy combining creativity with purpose to create designs that
-                    are visually appealing, organized, and easy to use.</p>
-                <p>My approach begins with understanding the needs of the user and finding a thoughtful way to bring the
-                    project to life. I am especially interested in responsive web design, branding, typography, and
-                    accessibility, and I enjoy continuing to learn new skills that help me grow as a designer.</p>
+                <h2>
+                    Designing with creativity, clarity, and purpose.
+                </h2>
+                <p>
+                    I'm a graphic and web designer with a passion
+                    for creating visual experiences that are both
+                    meaningful and functional. I'm currently
+                    completing my Bachelor of Arts in Graphic
+                    Design and Media Arts at Southern New
+                    Hampshire University.
+                </p>
+                <p>
+                    My work combines graphic design, responsive
+                    web development, branding, typography, and
+                    user-centered design. I enjoy exploring how
+                    creative decisions can improve communication,
+                    accessibility, and the overall user experience.
+                </p>
+                <p>
+                    I bring a detail-oriented approach to every
+                    project, balancing visual aesthetics with
+                    thoughtful problem-solving. I'm particularly
+                    interested in web design, front-end development,
+                    UI/UX design, and accessible digital experiences.
+                </p>
+                <div class="about-actions">
+                    <a class="button secondary-button" href="#skills">
+                        Explore My Skills
+                    </a>
+                </div>
             </div>
         </section>
+
+        <!-- ============================================================
+                 07. SKILLS & TOOLS
+                 ============================================================ -->
         <section class="skills-section" id="skills">
             <div class="section-heading">
                 <p class="eyebrow">Capabilities</p>
                 <h2>Skills &amp; Tools</h2>
                 <p>A growing combination of visual design, web design, and technical skills developed through academic
                     coursework, personal projects, and professional experiences. </p>
-
             </div>
             <div class="skills-grid">
                 <div class="skill-group">
-                    <h3>Web Design</h3>
+                    <span class="skill-number" aria-hidden="true">01</span>
+                    <h3>Web Development</h3>
                     <ul>
-                        <li>HTML and CSS</li>
+                        <li>HTML5 &amp; CSS3</li>
+                        <li>Responsive Web Design</li>
                         <li>Bootstrap</li>
-                        <li>Responsive Design</li>
-                        <li>Accessibility</li>
+                        <li>JavaScript Fundamentals</li>
                         <li>Basic SEO</li>
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>Visual Design</h3>
+                    <span class="skill-number" aria-hidden="true">02</span>
+                    <h3>UI/UX &amp; Accessibility</h3>
                     <ul>
-                        <li>Typography</li>
-                        <li>Color Theory</li>
-                        <li>Layout Design</li>
-                        <li>Print Design</li>
+                        <li>User-Centered Design</li>
+                        <li>Visual Hierarchy</li>
+                        <li>Wireframing</li>
+                        <li>Accessible HTML</li>
+                        <li>Keyboard Navigation</li>
+                        <li>Responsive Layouts</li>
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>Software</h3>
+                    <span class="skill-number" aria-hidden="true">03</span>
+                    <h3>Graphic &amp; Visual Design</h3>
                     <ul>
-                        <li>InDesign</li>
-                        <li>Photoshop</li>
-                        <li>Illustrator</li>
+                        <li>Brand Identity</li>
+                        <li>Typography</li>
+                        <li>Color Theory</li>
+                        <li>Layout &amp; Composition</li>
+                        <li>Print &amp; Digital Design</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <span class="skill-number" aria-hidden="true">04</span>
+                    <h3>Design &amp; Development Tools</h3>
+                    <ul>
+                        <li>Adobe Illustrator</li>
+                        <li>Adobe Photoshop</li>
+                        <li>Adobe InDesign</li>
                         <li>Figma</li>
                         <li>Visual Studio Code</li>
+                        <li>GitHub &amp; Netlify</li>
                     </ul>
                 </div>
             </div>
         </section>
+
+
+        <!-- ============================================================
+     08. EDUCATION & RESUME
+     ============================================================ -->
+
         <section class="resume-section" id="resume">
+
             <div class="resume-content">
 
-                <p class="eyebrow">Education &amp; Recognition</p>
-<h2>Continuing to grow as a designer.</h2>
+                <p class="eyebrow">
+                    Education &amp; Recognition
+                </p>
 
-<div class="resume-grid">
-  <div class="education-summary">
-    <p>
-      My education has helped me strengthen my creativity, technical skills,
-      and understanding of thoughtful design. I am proud of the progress I
-      have made and the academic recognition I have earned along the way.
-    </p>
+                <h2>
+                    Continuing to grow as a designer.
+                </h2>
 
-    <a
-      class="button primary-button"
-      href="assets/files/tabitha-kelley-resume.pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      View My Résumé
-    </a>
-  </div>
+                <!-- Education Information -->
 
-  <div class="education-details">
-    <p class="degree">
-      <strong>Bachelor of Arts in Graphic Design and Media Arts</strong><br>
-      Southern New Hampshire University
-    </p>
+                <div class="resume-grid">
 
-    <ul class="honors-list">
-      <li>President’s List — Spring and Summer 2026</li>
-      <li>Honor Roll — Five Consecutive Terms</li>
-      <li>Alpha Sigma Lambda National Honor Society — Inducted Summer 2026</li>
-      <li>National Society of Leadership and Success — Induction in Progress</li>
-    </ul>
-  </div>
-</div>
+                    <!-- Education Summary -->
 
+                    <div class="education-summary">
+
+                        <p>
+                            As I complete my Bachelor of Arts
+                            in Graphic Design and Media Arts
+                            at Southern New Hampshire University,
+                            I've continued to develop my technical
+                            abilities, creative problem-solving
+                            skills, and understanding of
+                            user-centered design.
+                        </p>
+
+                        <p>
+                            My academic achievements reflect
+                            my dedication to continuous learning,
+                            attention to detail, and commitment
+                            to producing thoughtful, high-quality
+                            work.
+                        </p>
+
+                        <a class="button primary-button" href="assets/files/tabitha-kelley-resume.pdf" target="_blank"
+                            rel="noopener noreferrer">
+                            View My Résumé
+                        </a>
+
+                    </div>
+
+                    <!-- Degree & Academic Recognition -->
+
+                    <div class="education-details">
+
+                        <p class="degree">
+
+                            <strong>
+                                Bachelor of Arts in Graphic
+                                Design and Media Arts
+                            </strong>
+
+                            <br>
+
+                            Southern New Hampshire University
+
+                        </p>
+
+                        <ul class="honors-list">
+
+                            <li>
+                                President’s List — Spring and
+                                Summer 2026
+                            </li>
+
+                            <li>
+                                Honor Roll — Six Consecutive Terms
+                            </li>
+
+                            <li>
+                                Alpha Sigma Lambda National
+                                Honor Society — Inducted Summer 2026
+                            </li>
+
+                            <li>
+                                National Society of Leadership
+                                and Success — Inducted Fall 2026
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <!-- Academic Achievement Highlights -->
+
+                <div class="achievement-grid">
+
+                    <article class="achievement-card">
+
+                        <p class="achievement-value">6</p>
+
+                        <h3>Consecutive Terms</h3>
+
+                        <p>Honor Roll recognition</p>
+
+                    </article>
+
+                    <article class="achievement-card">
+
+                        <p class="achievement-value">ASL</p>
+
+                        <h3>Alpha Sigma Lambda</h3>
+
+                        <p>National Honor Society</p>
+
+                    </article>
+
+                    <article class="achievement-card">
+
+                        <p class="achievement-value">NSLS</p>
+
+                        <h3>Leadership &amp; Success</h3>
+
+                        <p>National Society Membership</p>
+
+                    </article>
+
+                </div>
 
             </div>
+
         </section>
+
+        <!-- ============================================================
+                 09. CONTACT
+                 ============================================================ -->
+
         <section class="contact-section" id="contact">
-            <div class="contact-content">
-                <p class="eyebrow">Let's Connect</p>
-                    <h2>Interested in working together?</h2>
-                    <p>I am open to opportunities in graphic design, web design and digital design. Feel free to contact
-                        me to discuss a position or creative project.</p>
-                    <a class="button primary-button" href="mailto:tabithajean0927@gmail.com" target="_blank"
-                        rel="noopener noreferrer">Email Me</a>
-            </div>
-        </section>
-    </main>
-    <footer class="site-footer">
-        <p>&copy; 2026 Tabitha Kelley. Designed and developed by me.</p>
-        <a href="#top" class="back-to-top">Back to Top ↑</a>
-    </footer>
 
-    <script src="script.js"></script>
+            <div class="contact-content">
+
+                <p class="eyebrow">Let's Connect</p>
+
+                <h2>
+                    Let's create something meaningful.
+                </h2>
+
+                <p>
+                    I'm open to opportunities in graphic design,
+                    web design, front-end development, and
+                    digital design. Whether you'd like to
+                    discuss a position, a creative project,
+                    or a potential collaboration, I'd love
+                    to connect.
+                </p>
+
+                <div class="contact-actions">
+
+                    <a class="button primary-button" href="mailto:tabithajean0927@gmail.com">
+                        Email Me
+                    </a>
+
+                    <a class="button secondary-button" href="https://www.linkedin.com/in/tabitha-kelley/"
+                        target="_blank" rel="noopener noreferrer">
+                        Connect on LinkedIn
+                    </a>
+
+                    <a class="button secondary-button" href="https://github.com/tabithajean0927" target="_blank"
+                        rel="noopener noreferrer">
+                        View GitHub
+                    </a>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+             10. FOOTER
+             ============================================================ -->
+    <footer class="site-footer">
+        <p>© 2026 Tabitha Kelley. Designed and developed by me.</p>
+        <a class="back-to-top" href="#top">Back to Top ↑</a>
+    </footer>
 </body>
 
 </html>
